@@ -1,13 +1,13 @@
-# OpenVPN 管理系统（Debian 12，前后端分离）
+# OpenVPN 管理系统
 
 本项目实现：
 
+-推荐系统：Debian 12
 - Spring Boot 2.7 + MySQL 后端 API
 - Vue3 + TypeScript + Element Plus 前端管理台
 - OpenVPN / Easy-RSA 证书生命周期管理（支持 mock/真实模式）
 - 月度轮换、过期吊销、一次性下载令牌直下（60 秒有效且一次性）、审计日志
 - 管理员登录：密码 + TOTP 二次验证
-- Apple 风石墨黑主题（`#1D1D1F`）且禁用蓝/紫主视觉
 
 ## 目录结构
 
