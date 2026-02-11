@@ -1,0 +1,12 @@
+# 定时任务：周期执行证书轮换。
+[Unit]
+Description=OpenVPN Admin Daily Rotation Job
+After=network.target
+
+[Service]
+Type=oneshot
+User=vpnadmin
+Group=vpnadmin
+WorkingDirectory=/opt/vpn-admin/backend
+EnvironmentFile=-/etc/vpn-admin/backend.env
+ExecStart=/usr/bin/curl -fsS -H "X-Internal-Token: ${APP_INTERNAL_TOKEN}" -X POST http://127.0.0.1:8080/internal/tasks/rotate

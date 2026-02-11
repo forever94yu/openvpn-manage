@@ -1,0 +1,10 @@
+# 定时任务：周期处理到期证书。
+[Unit]
+Description=Run VPN expiry sweep every 5 minutes
+
+[Timer]
+OnCalendar=*:0/5
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,10 @@
+# 定时任务：周期清理下载令牌。
+[Unit]
+Description=Run download token cleanup every 2 minutes
+
+[Timer]
+OnCalendar=*:0/2
+Persistent=true
+
+[Install]
+WantedBy=timers.target
